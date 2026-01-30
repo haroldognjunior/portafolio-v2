@@ -1,0 +1,27 @@
+{
+  "files": {
+    "main.css": "/portafolio-v2/static/css/main.16ca9263.css",
+    "main.js": "/portafolio-v2/static/js/main.6b24b13e.js",
+    "static/js/453.3afec7ef.chunk.js": "/portafolio-v2/static/js/453.3afec7ef.chunk.js",
+    "static/media/fifityHealth.png": "/portafolio-v2/static/media/fifityHealth.64940badd156abb94aa4.png",
+    "static/media/sloan.png": "/portafolio-v2/static/media/sloan.26731ee4851d98e1bcb6.png",
+    "static/media/rumah.png": "/portafolio-v2/static/media/rumah.18eee9cecab466e059bd.png",
+    "static/media/theseus_.png": "/portafolio-v2/static/media/theseus_.a6a55041b5ec4e4eb2aa.png",
+    "static/media/check.png": "/portafolio-v2/static/media/check.a2c684b5e3d03814417b.png",
+    "static/media/movie.png": "/portafolio-v2/static/media/movie.99d544e076a65765686e.png",
+    "static/media/CV-Portafolio.pdf": "/portafolio-v2/static/media/CV-Portafolio.d2e29ea504604323dbed.pdf",
+    "static/media/almondCow.png": "/portafolio-v2/static/media/almondCow.ef23a71d1050dfcc0d42.png",
+    "static/media/pulpo.png": "/portafolio-v2/static/media/pulpo.5470ffbf759640641b02.png",
+    "static/media/mks.png": "/portafolio-v2/static/media/mks.fb045230eb5abdbe73d1.png",
+    "static/media/na.png": "/portafolio-v2/static/media/na.8f29441e9033ffa024c2.png",
+    "static/media/chat.png": "/portafolio-v2/static/media/chat.9b5544fb56230d16a76a.png",
+    "index.html": "/portafolio-v2/index.html",
+    "main.16ca9263.css.map": "/portafolio-v2/static/css/main.16ca9263.css.map",
+    "main.6b24b13e.js.map": "/portafolio-v2/static/js/main.6b24b13e.js.map",
+    "453.3afec7ef.chunk.js.map": "/portafolio-v2/static/js/453.3afec7ef.chunk.js.map"
+  },
+  "entrypoints": [
+    "static/css/main.16ca9263.css",
+    "static/js/main.6b24b13e.js"
+  ]
+}
